@@ -1,0 +1,10 @@
+{
+  "name": "Ponto da Casa",
+  "short_name": "Ponto da Casa",
+  "description": "Gestão da equipe: documentos, rotinas e painel de controle.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1c2d5a",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

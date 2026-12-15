@@ -22,8 +22,8 @@ Roda no navegador do computador ou do celular (pode ser instalado na tela inicia
 
 ```bash
 npm install
-npm run dev      # desenvolvimento
-npm run build    # gera a pasta dist/ para publicar (GitHub Pages, Netlify, Vercel…)
+npm run dev      # desenvolvimento (abre fonte.html)
+npm run build    # monta o site e copia para a raiz (index.html + assets/), que o GitHub Pages publica do main
 ```
 
 ## Importante
