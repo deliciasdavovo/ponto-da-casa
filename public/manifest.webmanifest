@@ -4,7 +4,7 @@
   "description": "Gestão da equipe: documentos, rotinas e painel de controle.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fbf6ef",
-  "theme_color": "#7a3e1d",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1d4ed8",
   "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }
